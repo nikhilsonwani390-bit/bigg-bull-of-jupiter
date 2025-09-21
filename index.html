@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>THE BIG BULL OF JUPITER</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Orbitron', sans-serif;
+      background: black;
+      color: white;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Animated Stars Background */
+    body::before {
+      content: '';
+      position: fixed;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(0,255,255,0.2) 10%, transparent 80%), 
+                  radial-gradient(circle, rgba(0,0,255,0.15) 20%, transparent 70%),
+                  url('https://www.transparenttextures.com/patterns/stardust.png');
+      background-repeat: repeat;
+      animation: moveBackground 60s linear infinite;
+      z-index: 0;
+      top: -50%;
+      left: -50%;
+    }
+
+    @keyframes moveBackground {
+      0% { transform: rotate(0deg) scale(1); }
+      100% { transform: rotate(360deg) scale(1.2); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: auto;
+      padding: 80px 30px;
+    }
+
+    h1 {
+      font-size: 4rem;
+      text-align: center;
+      color: #0ff;
+      text-shadow:
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 40px #00f,
+        0 0 80px #0ff;
+      animation: flicker 2s infinite alternate;
+    }
+
+    @keyframes flicker {
+      0% { opacity: 1; }
+      50% { opacity: 0.7; text-shadow: 0 0 20px #0ff, 0 0 60px #00f; }
+      100% { opacity: 1; }
+    }
+
+    .glow-box {
+      background: rgba(0, 0, 50, 0.4);
+      border: 2px solid #0ff;
+      border-radius: 20px;
+      padding: 30px;
+      margin-top: 50px;
+      box-shadow: 0 0 20px #0ff, 0 0 60px rgba(0, 255, 255, 0.3);
+      backdrop-filter: blur(6px);
+      transition: transform 0.3s ease;
+    }
+
+    .glow-box:hover {
+      transform: scale(1.02);
+    }
+
+    .glow-box h2 {
+      font-size: 2rem;
+      color: #ff00ff;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #f0f, 0 0 30px #f0f;
+    }
+
+    .glow-box p {
+      font-size: 1.3rem;
+      color: #ccc;
+      line-height: 1.8;
+    }
+
+    .members {
+      margin-top: 40px;
+    }
+
+    .members h3 {
+      font-size: 1.8rem;
+      color: #00ff99;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px #00ff99;
+    }
+
+    .members ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .members li {
+      font-size: 1.2rem;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      color: #fff;
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .members li::before {
+      content: "⚡";
+      position: absolute;
+      left: 0;
+      color: #0ff;
+      animation: flicker 2s infinite alternate;
+    }
+
+    /* Neon divider */
+    .divider {
+      height: 5px;
+      background: linear-gradient(90deg, transparent, #0ff, #00f, #0ff, transparent);
+      margin: 60px 0;
+      box-shadow: 0 0 20px #0ff;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .glow-box p {
+        font-size: 1.1rem;
+      }
+
+      .members li {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>THE BIG BULL OF JUPITER</h1>
+
+    <div class="divider"></div>
+
+    <div class="glow-box">
+      <h2>About Us</h2>
+      <p>
+        Our squad, <strong>THE BIG BULL OF JUPITER</strong>, stands for strength, dominance, and unbreakable unity. Just like the mighty bull symbolizes power, we charge ahead fearlessly, breaking every barrier in our way. Jupiter, the largest planet, represents our limitless spirit and unstoppable energy that makes us shine brighter than the rest. Together, we are not just a team — <span style="color:#ff00ff">we are a force of nature</span>: bold, unshakable, and ready to conquer every challenge that comes our way.
+      </p>
+    </div>
+
+    <div class="members glow-box">
+      <h3>Squad Members</h3>
+      <ul>
+        <li>1. Nikhil Sonwani</li>
+        <li>2. Ayush Sahu</li>
+        <li>3. Akant Chandra Patnayak</li>
+        <li>4. Abhay Uike</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
